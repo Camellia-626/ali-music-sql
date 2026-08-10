@@ -1,0 +1,6 @@
+activity_quintile,segment_label,user_count,avg_actions,avg_plays,avg_downloads,avg_active_days,avg_unique_songs,segment_total_actions,pct_of_total_actions
+1,Lowest 20%,107205,1.2,0.8,0.3,1.1,1.1,123689,0.8
+2,Low-Mid 20%,107205,2.9,2.0,0.9,1.8,2.2,316172,2.0
+3,Middle 20%,107205,7.6,5.6,1.8,3.8,4.5,810822,5.1
+4,Mid-High 20%,107205,20.6,16.5,3.8,8.9,9.2,2205317,13.9
+5,Top 20%,107204,115.9,101.1,13.9,28.0,27.3,12428087,78.2
